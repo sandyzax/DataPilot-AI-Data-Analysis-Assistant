@@ -1,0 +1,16 @@
+
+# Python virtual environment
+venv/
+.venv/
+
+# Temporary Python files
+__pycache__/
+*.pyc
+
+# Private environment variables and credentials
+.env
+.streamlit/secrets.toml
+
+# Testing and log files
+.pytest_cache/
+*.log
